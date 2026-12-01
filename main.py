@@ -1,6 +1,6 @@
 # main.py
 from register import register_user
-
+from login import login_user
 
 def show_menu():
     print("\n=== 簡易使用者管理系統 ===")
@@ -16,7 +16,7 @@ def main():
         if choice == "1":
             register_user()
         elif choice == "2":
-            print("[系統提示] 登入功能開發中...")
+            login_user()
         elif choice == "3":
             print("[系統提示] 查詢功能開發中...")
         elif choice == "0":

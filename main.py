@@ -1,4 +1,7 @@
 # main.py
+from register import register_user
+
+
 def show_menu():
     print("\n=== 簡易使用者管理系統 ===")
     print("1. 使用者註冊")
@@ -10,9 +13,8 @@ def main():
     while True:
         show_menu()
         choice = input("請選擇功能 (0-3): ").strip()
-
         if choice == "1":
-            print("[系統提示] 註冊功能開發中...")
+            register_user()
         elif choice == "2":
             print("[系統提示] 登入功能開發中...")
         elif choice == "3":
